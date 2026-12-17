@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F7FA"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Запись на приём"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#234D68"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/inputOwner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Имя владельца"
+        android:inputType="textPersonName"/>
+
+    <Spinner
+        android:id="@+id/spinnerPet"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/inputPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Номер телефона"
+        android:inputType="phone"/>
+
+    <Spinner
+        android:id="@+id/spinnerService"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/inputDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Выберите дату приёма"
+        android:focusable="false"
+        android:clickable="true"
+        android:inputType="none"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnSaveAppointment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="Сохранить запись"
+        android:backgroundTint="#397A9E"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Мои записи"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#234D68"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/appointmentsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnBackAppointments"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="Назад"
+        android:backgroundTint="#DCE8EF"
+        android:textColor="#234D68"/>
+
+</LinearLayout>
